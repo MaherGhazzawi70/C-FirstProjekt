@@ -1,0 +1,15 @@
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\bin\Debug\net10.0\Firstprojekt.exe
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\bin\Debug\net10.0\Firstprojekt.deps.json
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\bin\Debug\net10.0\Firstprojekt.runtimeconfig.json
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\bin\Debug\net10.0\Firstprojekt.dll
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\bin\Debug\net10.0\Firstprojekt.pdb
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\Firstprojekt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\Firstprojekt.AssemblyInfoInputs.cache
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\Firstprojekt.AssemblyInfo.cs
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\Firstprojekt.csproj.CoreCompileInputs.cache
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\Firstprojekt.sourcelink.json
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\Firstprojekt.dll
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\refint\Firstprojekt.dll
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\Firstprojekt.pdb
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\Firstprojekt.genruntimeconfig.cache
+C:\Users\maher\OneDrive\Bureau\Code 4\C#\Firstprojekt\obj\Debug\net10.0\ref\Firstprojekt.dll
